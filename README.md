@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/35e7f06b-6320-41c5-aa5f-af34e5787a57
+https://github.com/user-attachments/assets/0fb93843-73e1-4aaa-803e-1614db40b6f4
 
 A Chrome extension that maps application form fields to saved profile data, shows confidence-scored suggestions, and fills only the fields selected by the user. Rule-based matching is the default, with optional local or cloud model assistance for uncertain fields.
 就活・インターン・留学などの申込フォームを解析し、保存済みプロフィールから入力候補をプレビューして、利用者が選んだ項目だけを反映するChrome拡張機能です。
